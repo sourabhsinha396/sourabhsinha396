@@ -1,5 +1,5 @@
 <div align="center">
-<h1 align="center">Aloha! <img width="35" src="https://github.com/1999AZZAR/1999AZZAR/blob/main/resources/img/waving.gif">, I'm Sourabh</h1>
+<h1 align="center">Aloha!, I'm Sourabh</h1>
 <h4 align="center">a Software developer with experience of working at 3 early-age startups.</h4>
 </div>
 
