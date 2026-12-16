@@ -6,7 +6,7 @@
 
 
 ## :sassy_man:  About me
-- :school: I am a `Software Developer` with 6+ years of experience.
+- :school: I started as a `Software Developer` and have 6.5+ years of experience.
 - :trophy: `Blog` I love to write on Clean Code, Unit Testing, Databases and Python Frameworks [Algoholic](https://algoholic.io).
 - :technologist: I have experience with Background Tasks, Advanced Query Optimization , Websockets and much more.
 - :computer: I once did some competitive programming [nofoobar](https://leetcode.com/nofoobar/)
